@@ -2,11 +2,11 @@
  "method": "Para cada rodada a partir da 11ª, o modelo é ajustado só com os jogos anteriores e prevê a rodada seguinte.",
  "firstPredictedRound": 11,
  "total": {
-  "games": 4201,
-  "brier": 0.6095,
-  "baselineBrier": 0.6351,
-  "logloss": 1.0174,
-  "favoriteHitRate": 0.4956,
+  "games": 4211,
+  "brier": 0.6096,
+  "baselineBrier": 0.6349,
+  "logloss": 1.0175,
+  "favoriteHitRate": 0.4961,
   "market": {
    "games": 4201,
    "brier": 0.6095,
@@ -183,11 +183,11 @@
    }
   },
   "2026": {
-   "games": 270,
-   "brier": 0.6025,
-   "baselineBrier": 0.6381,
-   "logloss": 1.0046,
-   "favoriteHitRate": 0.5259,
+   "games": 280,
+   "brier": 0.6044,
+   "baselineBrier": 0.636,
+   "logloss": 1.007,
+   "favoriteHitRate": 0.5321,
    "market": {
     "games": 270,
     "brier": 0.6025,
