@@ -8,9 +8,9 @@
   "logloss": 1.0175,
   "favoriteHitRate": 0.4961,
   "market": {
-   "games": 4201,
-   "brier": 0.6095,
-   "marketBrier": 0.5945
+   "games": 4211,
+   "brier": 0.6096,
+   "marketBrier": 0.5944
   }
  },
  "seasons": {
@@ -189,8 +189,8 @@
    "logloss": 1.007,
    "favoriteHitRate": 0.5321,
    "market": {
-    "games": 270,
-    "brier": 0.6025,
+    "games": 280,
+    "brier": 0.6044,
     "marketBrier": 0.5773
    }
   }
